@@ -18,3 +18,14 @@ Tumi Mundo wil een responsive website ondersteuning bieden aan ouders en kindere
 Een responsive website bouwen met het gegeven figma design. Op deze website komen de verhalen te staan die in 2 talen te luisteren zijn.
 
 <img width="1508" alt="Screenshot 2024-03-05 at 19 07 05" src="https://github.com/MisahSaid/server-side-rendering-server-side-website/assets/144008464/56d40ba0-ecb8-4378-9def-b7fe6caa2b72">
+
+## DOD's
+
+Deze opdracht is done als:
+
+[x] Je hebt een website ontworpen en gemaakt met Node, Express en EJS en een REST API
+ Je website is online gepubliceerd
+ Je hebt je proces bijgehouden in de Wiki
+ Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
+ Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
+ Je toont aan dat je in de bouwfase verschillende server-side en client-side methoden en technieken hebt ingezet om het ontwerp te realiseren
