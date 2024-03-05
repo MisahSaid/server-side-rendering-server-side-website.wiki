@@ -1,6 +1,13 @@
 Welcome to the server-side-rendering-server-side-website wiki! 
 
-# Start!
+# Table of Content 🍒
+[week 1 👼🏻🍒](https://github.com/MisahSaid/server-side-rendering-server-side-website/wiki/Week-1-%F0%9F%91%BC%F0%9F%8F%BB%F0%9F%8D%92)
+> Overzicht van wat ik heb gedaan in de eerste week: start van bouwen en integreren.
+
+[week 2 🍓🍰💌](https://github.com/MisahSaid/server-side-rendering-server-side-website/wiki/week-2-%F0%9F%8D%93%F0%9F%8D%B0%F0%9F%92%8C---oplevering!)
+> Overzicht van wat ik heb gedaan in de laatste week en toe werkend naar de oplevering!
+
+## Start!
 Welkom bij mijn wiki voor sprint 8, hierin heb ik een nieuwe opdrachtgever gekozen namelijk Tumi Mundo! Wil je volledig lezen wat de opdracht is en alles wat erbij komt kijken? [Lees dan hier de Read.me!](https://github.com/MisahSaid/server-side-rendering-server-side-website?tab=readme-ov-file#readme) 
 
 ***
@@ -11,10 +18,3 @@ Tumi Mundo wil een responsive website ondersteuning bieden aan ouders en kindere
 Een responsive website bouwen met het gegeven figma design. Op deze website komen de verhalen te staan die in 2 talen te luisteren zijn.
 
 <img width="1508" alt="Screenshot 2024-03-05 at 19 07 05" src="https://github.com/MisahSaid/server-side-rendering-server-side-website/assets/144008464/56d40ba0-ecb8-4378-9def-b7fe6caa2b72">
-
-## Table of Content 🍒
-[week 1](https://github.com/MisahSaid/server-side-rendering-server-side-website/wiki/Home/_edit)
-> Overzicht van wat ik heb gedaan in de eerste week: start van bouwen en integreren.
-
-[week 2](https://github.com/MisahSaid/server-side-rendering-server-side-website/wiki/Home/_edit)
-> Overzicht van wat ik heb gedaan in de laatste week en toe werkend naar de oplevering!
