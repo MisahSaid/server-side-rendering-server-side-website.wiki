@@ -19,3 +19,6 @@ en nog veel meer, maar uit eindelijk hebben we hieruit een debriefing uit gemaak
 * Schrijf bij je schets welke onderdelen van een pagina je in partials(roze) kan opdelen.
 
 Bekijk het live linkje: [Figma document](https://www.figma.com/file/G8PyuPhvj2aB3JXFSCKlRA/Ontwerpen-%2F-schetsen?type=whiteboard&node-id=0%3A1&t=mdcbFz3QKXAvWYre-1)
+
+# Donderdag, Vrijdag
+Ik heb deze sprint ervoor gekozen om naar het praticum te gaan omdat ik de stof nog best lastig vond en graag meer tijd in wilde besteden.
