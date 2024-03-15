@@ -54,7 +54,9 @@ Ik heb toen een lijstje gemaakt met alle url's die ik nodig zal hebben:
 
 * https://fdnd-agency.directus.app/items/tm_playlist
 
->mist nog uitleg my bad
+* https://fdnd-agency.directus.app/items/tm_story
+
+Maar hoe heb ik het nou uit eindelijk gedaan? Ik wilde alle stories laden daarvoor heb ik het volgende linkje gebruikt: https://fdnd-agency.directus.app/items/tm_story
 
 ```js
 
@@ -66,4 +68,30 @@ app.get('/', function(request, response) {
     response.render('lessons', {stories: storiesDataUitDeAPI.data})
   });
 })
+```
+
+Maar eigenlijk het enige wat ik wilde gebruiken van de data was, het title, summary en img.
+<img width="1009" alt="Screenshot 2024-03-15 at 11 40 44" src="https://github.com/MisahSaid/server-side-rendering-server-side-website/assets/144008464/3645bbc5-34ef-49c3-859c-05e1a0ea48e4">
+
+dit heb ik dan als volgt gedaan:
+```js
+        <div class="stories">
+            <% stories.forEach(function(story) { %>
+                <article>
+                    <h4><%= story.title %></h4>
+                    <p><%= story.summary %></p>
+                    <img src="https://fdnd-agency.directus.app/assets/<%= story.image %>">
+        
+                    <div class="play">
+                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="9" cy="9" r="9" fill="#3A54DE"/>
+                                <path d="M12.8159 9.79593C13.3367 9.39301 13.3367 8.60684 12.8159 8.20391C11.2422 6.98623 9.48494 6.02645 7.60988 5.3605L7.26734 5.23884C6.61199 5.00608 5.91977 5.44948 5.83105 6.12596C5.58317 8.01608 5.58317 9.98377 5.83105 11.8739C5.91977 12.5504 6.61199 12.9938 7.26733 12.761L7.60988 12.6393C9.48494 11.9734 11.2422 11.0136 12.8159 9.79593Z" fill="white"/>
+                        </svg>
+        
+                        <p>3 min. 5 sec</p>
+                    </div>
+                            
+                </article>
+        <% }) %>
+        </div>
 ```
