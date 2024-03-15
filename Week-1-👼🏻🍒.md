@@ -45,7 +45,10 @@ Ja top, alles staat maar hou laadt je nou dynamische data?? Ik heb hierbij terug
 Okay mijn verwarre hoofd wist nu dus een paar dingen, we moeten een site map maken (urls design), we gaan een forEach loop moeten gebruiken (ps ik wist nog niet precies wat dat inhield) en we hebben url's nodig waar de data staat.
 
 Ik heb toen een lijstje gemaakt met alle url's die ik nodig zal hebben:
+
 https://fdnd-agency.directus.app/items/tm_language
+
 https://fdnd-agency.directus.app/items/tm_speaker_profile
+
 https://fdnd-agency.directus.app/items/tm_audio
 https://fdnd-agency.directus.app/items/tm_playlist
