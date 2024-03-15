@@ -46,9 +46,10 @@ Okay mijn verwarre hoofd wist nu dus een paar dingen, we moeten een site map mak
 
 Ik heb toen een lijstje gemaakt met alle url's die ik nodig zal hebben:
 
-https://fdnd-agency.directus.app/items/tm_language
+* https://fdnd-agency.directus.app/items/tm_language
 
-https://fdnd-agency.directus.app/items/tm_speaker_profile
+* https://fdnd-agency.directus.app/items/tm_speaker_profile
 
-https://fdnd-agency.directus.app/items/tm_audio
-https://fdnd-agency.directus.app/items/tm_playlist
+* https://fdnd-agency.directus.app/items/tm_audio
+
+* https://fdnd-agency.directus.app/items/tm_playlist
