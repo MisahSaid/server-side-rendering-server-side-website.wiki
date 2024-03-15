@@ -1,6 +1,6 @@
 > Disclaimer!!! Deze keer pak in mijn wiki schrijf style weer een beetje andersop op de hoop dat ik uiteindelijk de perfecte manier van documenteren vind! Ik heb mijn wiki ingedeeld in 2 weken, omdat het project ongeveer 2 weken duurt. Je kunt per week, per dag vinden wat ik heb gedaan en elke fase ik heb doorlopen die dag van de DLC! Have fun reading xoxo 
 
-# Maandag, 4 maart - (Briefing & Opdrachtgever Kiezen!)
+# Maandag, 4 maart - (Briefing & Opdrachtgever Kiezen!) Analyseren
 > 2.3.1 : Luistert en vraagt door, neemt wat een ander zegt serieus.
 
 We begonnen de dag met uitleg over de nieuwe opdracht, en na de uitleg gingen we met het team zitten om de briefing te maken. Linkje naar de volledige debriefing: [ReadMe](https://github.com/MisahSaid/server-side-rendering-server-side-website?tab=readme-ov-file#debriefing)
@@ -20,7 +20,7 @@ en nog veel meer, maar uit eindelijk hebben we hieruit een debriefing uit gemaak
 
 Bekijk het live linkje: [Figma document](https://www.figma.com/file/G8PyuPhvj2aB3JXFSCKlRA/Ontwerpen-%2F-schetsen?type=whiteboard&node-id=0%3A1&t=mdcbFz3QKXAvWYre-1)
 
-# Donderdag, Vrijdag
+# Donderdag, Vrijdag - Bouwen
 Ik heb deze sprint ervoor gekozen om naar het praticum te gaan omdat ik de stof nog best lastig vond en graag meer tijd in wilde besteden.
 
 Hoe zorg jij er bijvoorbeeld voor dat je je bestand local kan opstarten en nmp install doet etc. Ik heb dit namelijk gedaan met behulp van een 2e jaars, en vervolgens nogmaals door heen ben gegaan met het practicum. 
