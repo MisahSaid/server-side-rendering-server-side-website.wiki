@@ -25,13 +25,16 @@ Ik heb deze sprint ervoor gekozen om naar het praticum te gaan omdat ik de stof 
 
 Hoe zorg jij er bijvoorbeeld voor dat je je bestand local kan opstarten en nmp install doet etc. Ik heb dit namelijk gedaan met behulp van een 2e jaars, en vervolgens nogmaals door heen ben gegaan met het practicum. 
 
+## Opstarten
 ![WhatsApp Image 2024-03-15 at 10 35 08](https://github.com/MisahSaid/server-side-rendering-server-side-website/assets/144008464/89e5f4aa-77e1-4453-9073-49bf34452ee9)
 
 okay top!! Het werkt!
 
 <img width="643" alt="Screenshot 2024-03-15 at 10 37 16" src="https://github.com/MisahSaid/server-side-rendering-server-side-website/assets/144008464/7432db8a-938f-42c1-b0a6-53838a7b045b">
 
+## Url design??
 Maar nu, hoe begin je? Want we hebben een super document gekregen met super veel pagina's. Hoe begin ik dit en je url's moeilijk! Of toch niet?! Ik heb tijdens het practicum ook nog even gekeken hoe ik dit het beste aan kan pakken en hoe ik de url's zou benoemen:
 
 ![WhatsApp Image 2024-03-15 at 10 36 17](https://github.com/MisahSaid/server-side-rendering-server-side-website/assets/144008464/c20f296d-fac7-4263-8059-21df023c1449)
 
+## Dynamische data inladen..
