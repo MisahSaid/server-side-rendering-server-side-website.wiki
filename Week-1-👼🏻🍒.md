@@ -53,3 +53,17 @@ Ik heb toen een lijstje gemaakt met alle url's die ik nodig zal hebben:
 * https://fdnd-agency.directus.app/items/tm_audio
 
 * https://fdnd-agency.directus.app/items/tm_playlist
+
+>mist nog uitleg my bad
+
+```js
+
+// TODO: routes voor deze pizza applicatie.. GET <-- haha pizza voorbeeld reference 
+app.get('/', function(request, response) {
+
+
+  fetchJson('https://fdnd-agency.directus.app/items/tm_story').then((storiesDataUitDeAPI) => {
+    response.render('lessons', {stories: storiesDataUitDeAPI.data})
+  });
+})
+```
