@@ -38,3 +38,10 @@ Maar nu, hoe begin je? Want we hebben een super document gekregen met super veel
 ![WhatsApp Image 2024-03-15 at 10 36 17](https://github.com/MisahSaid/server-side-rendering-server-side-website/assets/144008464/c20f296d-fac7-4263-8059-21df023c1449)
 
 ## Dynamische data inladen..
+Ja top, alles staat maar hou laadt je nou dynamische data?? Ik heb hierbij terug gekeken naar de pizza uitleg, aantekening van 6 maart:
+
+![WhatsApp Image 2024-03-15 at 10 42 43](https://github.com/MisahSaid/server-side-rendering-server-side-website/assets/144008464/df65ac97-7456-42a2-88a0-3287b2d869f6)
+
+Okay mijn verwarre hoofd wist nu dus een paar dingen, we moeten een site map maken (urls design), we gaan een forEach loop moeten gebruiken (ps ik wist nog niet precies wat dat inhield) en we hebben url's nodig waar de data staat.
+
+Ik heb toen een lijstje gemaakt met alle url's die ik nodig zal hebben:
