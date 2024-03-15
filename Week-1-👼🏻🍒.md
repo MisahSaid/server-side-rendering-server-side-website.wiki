@@ -1,7 +1,15 @@
 > Disclaimer!!! Deze keer pak in mijn wiki schrijf style weer een beetje andersop op de hoop dat ik uiteindelijk de perfecte manier van documenteren vind! Ik heb mijn wiki ingedeeld in 2 weken, omdat het project ongeveer 2 weken duurt. Je kunt per week, per dag vinden wat ik heb gedaan en elke fase ik heb doorlopen die dag van de DLC! Have fun reading xoxo 
 
 # Maandag, 4 maart - (Briefing & Opdrachtgever Kiezen!)
+> 2.3.1 : Luistert en vraagt door, neemt wat een ander zegt serieus.
 
+We begonnen de dag met uitleg over de nieuwe opdracht, en na de uitleg gingen we met het team zitten om de briefing te maken. Linkje naar de volledige debriefing: [ReadMe](https://github.com/MisahSaid/server-side-rendering-server-side-website?tab=readme-ov-file#debriefing)
+
+We begonnen met een paar vragen op te stellen:
+- Wat, waarom, hoe?
+- Wat is de belangrijkste data die moet worden weergeven/ aangepast?
+
+en nog veel meer, maar uit eindelijk hebben we hieruit een debriefing uit gemaakt en hebben we gezamelijk met de opdrachtgevers ook gekeken naar de vraag wat hebben wij van hen nodig om verder kunnen? Welke data hebben we nu nodig etc. 
 # Woensdag, 6 maart
 ## Ontwerpen & Schetsen
 
